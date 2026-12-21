@@ -4,24 +4,29 @@ My journey of learning Data Structures and Algorithms in C++.
 Every program here is written by me after understanding the concept.
 
 ## About me
-BTech student (CSBS), learning DSA in C++ with web development on the side.
+BTech CSE student, currently in 3rd semester. Learning DSA in C++
+and web development side by side.
 
 ## Folder structure
 | Folder | Topics |
 |---|---|
-| 01-basics-patterns | Loops, pattern printing, basic programs |
-| 02-arrays | Array operations, searching, sorting |
-| 03-strings | String problems |
-| 04-recursion | Recursion and backtracking |
+| 00-basics | Input/output, percentage, ASCII, square of a number, sum of two numbers |
+| 01-conditions | Nested if, profit and loss, vowel/consonant check |
+| 02-loop | AP series, counting digits, loop basics |
 
-More folders will be added as I progress.
+More folders will be added as I move to patterns, arrays, strings and recursion.
 
 ## How I use this repo
-- Solve first, then commit with a short note on the approach
-- Each topic folder has a notes file with time complexity and key ideas
+- Write the program myself after the class, then push it
+- Each folder has a notes file with key points and mistakes I made
+- I commit after every study session
 
 ## Progress
-- [x] Basics and patterns (in progress)
+- [x] Basics
+- [x] Conditions
+- [x] Loops (in progress)
+- [ ] Patterns
+- [ ] Functions
 - [ ] Arrays
 - [ ] Strings
 - [ ] Recursion
@@ -30,5 +35,5 @@ More folders will be added as I progress.
 - [ ] Dynamic programming
 
 ## Connect
-- LinkedIn: [your link]
-- LeetCode: [your link, once you create it]
+- LinkedIn: https://www.linkedin.com/in/sarthakshaw/
+- LeetCode: https://leetcode.com/u/SarthakShaw07/
