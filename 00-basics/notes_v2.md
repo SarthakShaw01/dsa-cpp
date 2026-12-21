@@ -1,51 +1,51 @@
-\# 00-basics: Notes\
+\# \*\*00-basics: Notes\*\*\
 \
-\## What this module is about\
+\## \*\*What this module is about\*\*\
 \
-This module covers basic C++ programs using input, output, variables and calculations.\
-It also introduces arrays, loops, type conversion and basic character operations.\
+This module covers basic C++ programs using input, output, variables and calculations.\\\
+It also introduces arrays, loops, type conversion and simple conditions.\
 \
-\## Programs in this folder\
+\## \*\*Programs in this folder\*\*\
 \
-\| File | What it does |\
-\|---|---|\
-\| ascai.cpp | Finds the position of an uppercase alphabet character using ASCII values. |\
-\| percentage.cpp | Calculates the percentage from marks of 5 subjects. |\
-\| printfract.cpp | Finds and prints the fractional part of a real number. |\
-\| squareofagivennumber.cpp | Calculates the square of a given number. |\
-\| sum2num.cpp | Takes two numbers as input and prints their sum. |\
+\| File                       | What it does                                                        |\
+\| -------------------------- | ------------------------------------------------------------------- |\
+\| ascai.cpp                  | Finds the position of an uppercase alphabet character using ASCII values. |\
+\| percentage.cpp             | Calculates percentage from 5 subject marks.                        |\
+\| printfract.cpp             | Finds the fractional part of a real number.                         |\
+\| squareofagivennumber.cpp   | Calculates the square of a number.                                  |\
+\| sum2num.cpp                | Adds two numbers.                                                   |\
 \
-\## Key concepts\
+\## \*\*Key concepts\*\*\
 \
 \- Variables: Used to store data such as numbers and characters.\
-\- Data types: \`int\` stores integers, \`float\` stores decimal values and \`char\` stores a single character.\
-\- Input and output: \`cin\` takes input and \`cout\` displays output.\
+\- Data types: \`int\` stores integers, \`float\` stores decimal values and \`char\` stores characters.\
+\- \`cin\`: Takes input from the user.\
+\- \`cout\`: Displays output.\
 \- ASCII: Uppercase A to Z have values 65 to 90. Subtracting 64 gives positions 1 to 26.\
 \- Arrays: \`marks[5]\` stores marks of 5 subjects using indexes 0 to 4.\
 \- Loop: \`for\` repeats input and addition for all 5 subjects.\
-\- Percentage: \`(sum / 500.0) \* 100\`. Using \`500.0\` allows decimal division.\
+\- Percentage: \`(sum / 500.0) \* 100\`. Using \`500.0\` gives decimal division.\
 \- Type conversion: Converting \`float\` to \`int\` removes the decimal part towards zero.\
-\- Fractional part: Subtracting the integer value from the original number gives the fractional part.\
+\- Fractional part: Subtracting the integer value from the original number gives the remaining fraction.\
 \- Square: \`num \* num\`.\
 \- Sum: \`x + y\`.\
 \
-\## How I solved it (thinking process)\
+\## \*\*How I solved it (thinking process)\*\*\
 \
 1\. First I declared the required variables.\
 2\. Then I took input using \`cin\`.\
 3\. I stored the values in variables or an array.\
-4\. I performed the required calculation or type conversion.\
+4\. I performed the required calculation.\
 5\. Finally, I displayed the result using \`cout\`.\
 \
-\## Mistakes I made\
+\## \*\*Mistakes I made\*\*\
 \
 \- No clear coding mistakes are visible in these programs.\
 \- \`ascai.cpp\` accepts uppercase characters only.\
-\- \`printfract.cpp\` uses an adjustment for negative numbers before finding the fractional part.\
+\- \`printfract.cpp\` adjusts negative values before finding the fractional part.\
 \
-\## Things to remember\
+\## \*\*Things to remember\*\*\
 \
-\- Always declare variables before using them.\
 \- Array indexing starts from 0, so 5 elements use indexes 0 to 4.\
 \- Use \`500.0\` instead of \`500\` to avoid integer division.\
 \- Type conversion from \`float\` to \`int\` truncates towards zero.\
