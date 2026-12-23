@@ -25,9 +25,9 @@ More folders will be added as I move to patterns, arrays, strings and recursion.
 - [x] Basics
 - [x] Conditions
 - [x] Loops (in progress)
-- [ ] Patterns
-- [ ] Functions
-- [ ] Arrays
+- [x] Patterns (in progress)
+- [x] Functions (in progress)
+- [x] Arrays (in progress)
 - [ ] Strings
 - [ ] Recursion
 - [ ] Linked lists, stacks, queues
