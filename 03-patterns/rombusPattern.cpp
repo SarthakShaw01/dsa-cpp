@@ -5,9 +5,9 @@ int main(){
     cout<<"Enter a number:";
     cin>>n;
     
-    for(int i=1;i<=n+(n-1);i++){
-        for(int j=1; j<=n; j++){
-            if (i+j>=4 && i+j<=9) cout<<"*";
+    for(int i=1;i<=n;i++){
+        for(int j=1; j<=n+(n-1); j++){
+            if ((i+j)>=(n+1) && (i+j)<=(n+n)) cout<<"*";
             else cout<<" ";
         }cout<<endl;
     }
